@@ -1,0 +1,483 @@
+{
+  "appointments": [
+    {
+      "id": "APT001",
+      "doctorName": "Dr. Sarah Johnson",
+      "specialty": "Primary Care",
+      "date": "2025-08-10",
+      "time": "10:00 AM",
+      "status": "confirmed",
+      "type": "in-person"
+    },
+    {
+      "id": "APT002", 
+      "doctorName": "Dr. Michael Chen",
+      "specialty": "Cardiology",
+      "date": "2025-08-12",
+      "time": "2:30 PM",
+      "status": "pending",
+      "type": "telehealth"
+    }
+  ],
+  "availableSlots": [
+    {
+      "doctorName": "Dr. Sarah Johnson",
+      "specialty": "Primary Care",
+      "availableDates": [
+        { "date": "2025-08-15", "times": ["9:00 AM", "11:00 AM", "3:00 PM"] },
+        { "date": "2025-08-16", "times": ["10:00 AM", "2:00 PM", "4:00 PM"] }
+      ]
+    },
+    {
+      "doctorName": "Dr. Michael Chen", 
+      "specialty": "Cardiology",
+      "availableDates": [
+        { "date": "2025-08-18", "times": ["1:00 PM", "3:30 PM"] },
+        { "date": "2025-08-19", "times": ["9:30 AM", "2:30 PM"] }
+      ]
+    }
+  ],
+  "prescriptions": [
+    {
+      "id": "RX001",
+      "medicationName": "Lisinopril 10mg",
+      "prescribedBy": "Dr. Sarah Johnson",
+      "refillsRemaining": 2,
+      "lastFilled": "2025-07-15",
+      "pharmacy": "CVS Pharmacy - Main St",
+      "status": "active"
+    },
+    {
+      "id": "RX002",
+      "medicationName": "Metformin 500mg",
+      "prescribedBy": "Dr. Michael Chen",
+      "refillsRemaining": 0,
+      "lastFilled": "2025-06-20",
+      "pharmacy": "Walgreens - Oak Ave",
+      "status": "expired"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD001",
+      "items": ["Blood Pressure Monitor", "Test Strips"],
+      "status": "shipped",
+      "orderDate": "2025-08-01",
+      "estimatedDelivery": "2025-08-08",
+      "trackingNumber": "1Z123456789",
+      "total": "$89.99"
+    },
+    {
+      "id": "ORD002",
+      "items": ["Diabetic Supplies Kit"],
+      "status": "processing",
+      "orderDate": "2025-08-03",
+      "estimatedDelivery": "2025-08-10",
+      "trackingNumber": "pending",
+      "total": "$45.50"
+    }
+  ],
+  "deliveries": [
+    {
+      "orderId": "ORD001",
+      "status": "Out for Delivery",
+      "estimatedTime": "2:00 PM - 4:00 PM",
+      "deliveryOTP": "567890",
+      "trackingUpdates": [
+        { "timestamp": "2025-08-05 08:00", "status": "Package left facility" },
+        { "timestamp": "2025-08-05 10:30", "status": "Out for delivery" }
+      ]
+    }
+  ],
+  "doctors": [
+    {
+      "id": "DOC001",
+      "name": "Dr. Sarah Johnson",
+      "specialty": "Primary Care",
+      "experience": "15 years",
+      "education": "MD from Johns Hopkins",
+      "languages": ["English", "Spanish"],
+      "availability": "Mon-Fri 8:00 AM - 5:00 PM",
+      "rating": 4.8,
+      "acceptingNewPatients": true
+    },
+    {
+      "id": "DOC002",
+      "name": "Dr. Michael Chen",
+      "specialty": "Cardiology", 
+      "experience": "12 years",
+      "education": "MD from Harvard Medical School",
+      "languages": ["English", "Mandarin"],
+      "availability": "Mon-Thu 9:00 AM - 4:00 PM",
+      "rating": 4.9,
+      "acceptingNewPatients": false
+    },
+    {
+      "id": "DOC003",
+      "name": "Dr. Emily Rodriguez",
+      "specialty": "Dermatology",
+      "experience": "8 years", 
+      "education": "MD from Stanford University",
+      "languages": ["English", "Spanish"],
+      "availability": "Tue-Sat 10:00 AM - 6:00 PM",
+      "rating": 4.7,
+      "acceptingNewPatients": true
+    }
+  ],
+  "clinicInfo": {
+    "hours": {
+      "monday": "8:00 AM - 6:00 PM",
+      "tuesday": "8:00 AM - 6:00 PM", 
+      "wednesday": "8:00 AM - 6:00 PM",
+      "thursday": "8:00 AM - 6:00 PM",
+      "friday": "8:00 AM - 5:00 PM",
+      "saturday": "9:00 AM - 2:00 PM",
+      "sunday": "Closed"
+    },
+    "locations": [
+      {
+        "name": "Main Campus",
+        "address": "123 Healthcare Blvd, Medical City, MC 12345",
+        "phone": "(555) 123-4567",
+        "services": ["Primary Care", "Cardiology", "Dermatology", "Lab Services"]
+      },
+      {
+        "name": "Downtown Branch",
+        "address": "456 Central Ave, Downtown, MC 12346", 
+        "phone": "(555) 234-5678",
+        "services": ["Primary Care", "Urgent Care", "Pharmacy"]
+      }
+    ],
+    "services": [
+      "Primary Care",
+      "Telehealth Consultations",
+      "Lab Services",
+      "Imaging Services",
+      "Pharmacy Services",
+      "Emergency Care",
+      "Preventive Care"
+    ],
+    "billing": {
+      "phone": "(555) 999-0000",
+      "email": "billing@healthcareprovider.com",
+      "hours": "Mon-Fri 9:00 AM - 5:00 PM",
+      "paymentMethods": ["Insurance", "Credit Card", "Payment Plans"]
+    }
+  },
+  "patients": [
+    {
+      "patientId": "P001",
+      "phoneNumber": "+1234567890",
+      "name": "John Smith",
+      "email": "john.smith@email.com",
+      "dateOfBirth": "1980-05-15",
+      "address": "123 Main St, Anytown, ST 12345",
+      "emergencyContact": {
+        "name": "Jane Smith",
+        "phone": "+1234567891",
+        "relationship": "Spouse"
+      },
+      "prescriptions": [
+        {
+          "id": "RX001",
+          "medicationName": "Lisinopril 10mg",
+          "prescribedBy": "Dr. Sarah Johnson",
+          "refillsRemaining": 2,
+          "pharmacy": "CVS Pharmacy - Main St",
+          "status": "active",
+          "prescribedDate": "2025-07-01",
+          "dosage": "10mg once daily",
+          "instructions": "Take with food"
+        },
+        {
+          "id": "RX003",
+          "medicationName": "Atorvastatin 20mg",
+          "prescribedBy": "Dr. Michael Chen",
+          "refillsRemaining": 1,
+          "pharmacy": "CVS Pharmacy - Main St",
+          "status": "active",
+          "prescribedDate": "2025-06-15",
+          "dosage": "20mg once daily",
+          "instructions": "Take at bedtime"
+        }
+      ]
+    },
+    {
+      "patientId": "P002",
+      "phoneNumber": "+19876543210",
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@email.com",
+      "dateOfBirth": "1975-09-22",
+      "address": "456 Oak Ave, Somewhere, ST 67890",
+      "emergencyContact": {
+        "name": "Mike Johnson",
+        "phone": "+19876543211",
+        "relationship": "Spouse"
+      },
+      "prescriptions": [
+        {
+          "id": "RX004",
+          "medicationName": "Metformin 500mg",
+          "prescribedBy": "Dr. Emily Rodriguez",
+          "refillsRemaining": 3,
+          "pharmacy": "Walgreens - Oak Ave",
+          "status": "active",
+          "prescribedDate": "2025-07-10",
+          "dosage": "500mg twice daily",
+          "instructions": "Take with meals"
+        },
+        {
+          "id": "RX005",
+          "medicationName": "Levothyroxine 75mcg",
+          "prescribedBy": "Dr. Sarah Johnson",
+          "refillsRemaining": 0,
+          "pharmacy": "Walgreens - Oak Ave",
+          "status": "expired",
+          "prescribedDate": "2025-05-01",
+          "dosage": "75mcg once daily",
+          "instructions": "Take on empty stomach"
+        }
+      ]
+    },
+    {
+      "patientId": "P003",
+      "phoneNumber": "+15551234567",
+      "name": "Mike Chen",
+      "email": "mike.chen@email.com",
+      "dateOfBirth": "1990-12-03",
+      "address": "789 Pine St, Elsewhere, ST 11111",
+      "emergencyContact": {
+        "name": "Linda Chen",
+        "phone": "+15551234568",
+        "relationship": "Mother"
+      },
+      "prescriptions": [
+        {
+          "id": "RX006",
+          "medicationName": "Albuterol Inhaler",
+          "prescribedBy": "Dr. David Kim",
+          "refillsRemaining": 4,
+          "pharmacy": "CVS Pharmacy - Main St",
+          "status": "active",
+          "prescribedDate": "2025-07-20",
+          "dosage": "2 puffs as needed",
+          "instructions": "Use for shortness of breath"
+        }
+      ]
+    },
+    {
+      "patientId": "P004",
+      "phoneNumber": "+12025551234",
+      "name": "Emily Davis",
+      "email": "emily.davis@email.com",
+      "dateOfBirth": "1985-03-12",
+      "address": "321 Elm St, Capital City, DC 20001",
+      "emergencyContact": {
+        "name": "Robert Davis",
+        "phone": "+12025551235",
+        "relationship": "Father"
+      },
+      "prescriptions": [
+        {
+          "id": "RX007",
+          "medicationName": "Ibuprofen 400mg",
+          "prescribedBy": "Dr. Lisa Thompson",
+          "refillsRemaining": 2,
+          "pharmacy": "Rite Aid - Downtown",
+          "status": "active",
+          "prescribedDate": "2025-07-25",
+          "dosage": "400mg as needed",
+          "instructions": "Take with food, maximum 3 times daily"
+        },
+        {
+          "id": "RX008",
+          "medicationName": "Vitamin D3 2000IU",
+          "prescribedBy": "Dr. Sarah Johnson",
+          "refillsRemaining": 5,
+          "pharmacy": "CVS Pharmacy - Main St",
+          "status": "active",
+          "prescribedDate": "2025-06-01",
+          "dosage": "2000IU daily",
+          "instructions": "Take with meals"
+        }
+      ]
+    },
+    {
+      "patientId": "P005",
+      "phoneNumber": "+15105551357",
+      "name": "Jennifer Lee",
+      "email": "jennifer.lee@email.com",
+      "dateOfBirth": "1983-09-05",
+      "address": "654 Bay St, West Coast, CA 94101",
+      "emergencyContact": {
+        "name": "Kevin Lee",
+        "phone": "+15105551358",
+        "relationship": "Brother"
+      },
+      "prescriptions": []
+    }
+  ],
+  "users": [
+    {
+      "phoneNumber": "+1234567890",
+      "patientId": "P001",
+      "isVerified": true,
+      "lastLogin": "2025-08-04 14:30",
+      "registrationDate": "2024-01-15"
+    },
+    {
+      "phoneNumber": "+19876543210",
+      "patientId": "P002",
+      "isVerified": true,
+      "lastLogin": "2025-08-03 09:15",
+      "registrationDate": "2024-03-22"
+    },
+    {
+      "phoneNumber": "+15551234567",
+      "patientId": "P003",
+      "isVerified": true,
+      "lastLogin": "2025-08-05 11:45",
+      "registrationDate": "2024-05-10"
+    },
+    {
+      "phoneNumber": "+12025551234",
+      "patientId": "P004",
+      "isVerified": true,
+      "lastLogin": "2025-08-02 16:20",
+      "registrationDate": "2024-02-28"
+    },
+    {
+      "phoneNumber": "+15105551357",
+      "patientId": "P005",
+      "isVerified": true,
+      "lastLogin": "2025-08-01 08:30",
+      "registrationDate": "2024-04-12"
+    }
+  ],
+  "languages": [
+    { "code": "en", "name": "English" },
+    { "code": "es", "name": "Spanish" }
+  ],
+  "supportTickets": [
+    {
+      "id": "TICKET-20250805-001",
+      "type": "appointment",
+      "status": "open",
+      "priority": "medium",
+      "timestamp": "2025-08-05T10:30:00Z",
+      "phoneNumber": "+1234567890",
+      "request": "Request for appointment booking with Dr. Johnson for primary care consultation",
+      "assignedAgent": null,
+      "notes": "",
+      "lastUpdated": null
+    },
+    {
+      "id": "TICKET-20250805-002",
+      "type": "prescription",
+      "status": "open",
+      "priority": "high",
+      "timestamp": "2025-08-05T11:45:00Z",
+      "phoneNumber": "+1234567890",
+      "request": "Need urgent prescription refill for Lisinopril 10mg. Patient running out tomorrow and needs immediate assistance.",
+      "assignedAgent": null,
+      "notes": "",
+      "lastUpdated": null
+    },
+    {
+      "id": "TICKET-20250805-003",
+      "type": "appointment",
+      "status": "in-progress",
+      "priority": "medium",
+      "timestamp": "2025-08-05T09:30:00Z",
+      "phoneNumber": "+19876543210",
+      "request": "Want to reschedule existing appointment with Dr. Johnson from August 10th to August 12th due to work conflict.",
+      "assignedAgent": "Agent Smith",
+      "notes": "Contacted patient via WhatsApp. Patient confirmed availability for Aug 12. Checking doctor's schedule.",
+      "lastUpdated": "2025-08-05T10:15:00Z"
+    },
+    {
+      "id": "TICKET-20250805-004",
+      "type": "billing",
+      "status": "open",
+      "priority": "low",
+      "timestamp": "2025-08-05T08:20:00Z",
+      "phoneNumber": "+15551234567",
+      "request": "Question about insurance coverage for recent cardiology visit with Dr. Chen. Need clarification on copay amount.",
+      "assignedAgent": null,
+      "notes": "",
+      "lastUpdated": null
+    },
+    {
+      "id": "TICKET-20250805-005",
+      "type": "general",
+      "status": "closed",
+      "priority": "low",
+      "timestamp": "2025-08-04T16:30:00Z",
+      "phoneNumber": "+12025551234",
+      "request": "Asked for clinic hours and location information for both main campus and downtown branch.",
+      "assignedAgent": "Agent Johnson",
+      "notes": "Provided complete clinic information including hours, locations, and available services. Patient expressed satisfaction with the information provided.",
+      "lastUpdated": "2025-08-04T16:45:00Z"
+    },
+    {
+      "id": "TICKET-20250805-006",
+      "type": "technical",
+      "status": "in-progress",
+      "priority": "high",
+      "timestamp": "2025-08-05T13:15:00Z",
+      "phoneNumber": "+15105551357",
+      "request": "Unable to access patient portal. Getting 'Invalid credentials' error when trying to log in with registered phone number.",
+      "assignedAgent": "Agent Wilson",
+      "notes": "Escalated to IT support team. Password reset email sent to patient's registered email address. Following up in 24 hours.",
+      "lastUpdated": "2025-08-05T13:30:00Z"
+    },
+    {
+      "id": "TICKET-20250805-007",
+      "type": "appointment",
+      "status": "open",
+      "priority": "medium",
+      "timestamp": "2025-08-05T14:20:00Z",
+      "phoneNumber": "+1234567890",
+      "request": "Need to book follow-up appointment with Dr. Chen for cardiology consultation. Previous visit showed abnormal results.",
+      "assignedAgent": null,
+      "notes": "",
+      "lastUpdated": null
+    },
+    {
+      "id": "TICKET-20250805-008",
+      "type": "order_tracking",
+      "status": "closed",
+      "priority": "low",
+      "timestamp": "2025-08-04T11:00:00Z",
+      "phoneNumber": "+19876543210",
+      "request": "Inquiry about delivery status of diabetic supplies kit ordered on August 3rd.",
+      "assignedAgent": "Agent Davis",
+      "notes": "Provided tracking information. Package delivered successfully on August 5th at 2:30 PM. Customer confirmed receipt.",
+      "lastUpdated": "2025-08-05T14:30:00Z"
+    },
+    {
+      "id": "TICKET-20250805-009",
+      "type": "prescription",
+      "status": "open",
+      "priority": "medium",
+      "timestamp": "2025-08-05T15:45:00Z",
+      "phoneNumber": "+15551234567",
+      "request": "Request for prescription refill of Albuterol inhaler. Current inhaler is almost empty.",
+      "assignedAgent": null,
+      "notes": "",
+      "lastUpdated": null
+    },
+    {
+      "id": "TICKET-20250805-010",
+      "type": "complaint",
+      "status": "in-progress",
+      "priority": "high",
+      "timestamp": "2025-08-05T12:00:00Z",
+      "phoneNumber": "+12025551234",
+      "request": "Complaint about long wait time during last appointment. Waited over 45 minutes past scheduled time.",
+      "assignedAgent": "Agent Rodriguez",
+      "notes": "Acknowledged patient's concern. Reviewing scheduling procedures with clinic manager. Will follow up with patient within 48 hours.",
+      "lastUpdated": "2025-08-05T12:30:00Z"
+    }
+  ]
+}
